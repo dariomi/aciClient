@@ -14,7 +14,7 @@ authors = [
 ]
 dependencies = [
   "certifi>=2026.10.19",
-  "cryptography>=50.0.2,<51",
+  "cryptography>=50.0.2,<52",
   "httpx[socks]>=0.27,<1",
   "pyOpenSSL>=26.4.0,<27",
   "requests[socks]>=2.33.1,<3",
